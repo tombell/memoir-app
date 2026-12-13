@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/memoir-app.png" alt="Memoir App" width="600">
+</p>
+
 # Memoir App
 
 The front end application for the Memoir API, used for hosting track lists for
